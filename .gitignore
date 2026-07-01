@@ -1,0 +1,11 @@
+#测试结果不入库（每次运行都变）
+testresults/
+*.log
+*.tmp
+
+#Excel 临时文件不入库
+~*.xlsx
+~*.xls
+
+#个人配置
+.env.local
