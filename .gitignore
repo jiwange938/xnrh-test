@@ -1,5 +1,6 @@
-#测试结果不入库（每次运行都变）
-testresults/
+# 自动生成的结果不入库（截图、日志等）
+testresults/*/screenshots/
+testresults/*/auto/
 *.log
 *.tmp
 
