@@ -3,9 +3,9 @@ testresults/
 *.log
 *.tmp
 
-#Excel 临时文件不入库
-~*.xlsx
-~*.xls
+# Excel 临时文件不入库
+~$*.xlsx
+~$*.xls
 
 #个人配置
 .env.local
